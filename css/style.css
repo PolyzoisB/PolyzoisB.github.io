@@ -153,6 +153,7 @@ nav a[aria-current="page"] {
 .section { padding: 36px 0; }
 .section.tight { padding-top: 10px; }
 
+.section h1,
 .section h2 {
   margin: 0 0 18px;
   font-size: clamp(1.7rem, 3.5vw, 2.5rem);
@@ -293,4 +294,45 @@ nav a[aria-current="page"] {
 .section-actions {
   margin-top: 32px;
   text-align: center;
+}
+
+.profile-links {
+  padding-top: 16px;
+}
+
+.profile-links .btn-row {
+  justify-content: center;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .research-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.research-grid .card ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.research-grid .card li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+.research-grid .card li:last-child {
+  margin-bottom: 0;
+}
+
+.research-grid .card li::marker {
+  color: var(--accent);
 }
